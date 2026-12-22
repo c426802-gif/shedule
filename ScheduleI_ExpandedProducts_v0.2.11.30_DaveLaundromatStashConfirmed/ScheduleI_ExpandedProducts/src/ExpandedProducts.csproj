@@ -1,0 +1,60 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Configurations>Mono;Il2cpp</Configurations>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <PlatformTarget>x64</PlatformTarget>
+    <RootNamespace>ExpandedProducts</RootNamespace>
+    <Version>0.2.11.30</Version>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'Mono'">
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>ExpandedProducts_Mono</AssemblyName>
+    <DefineConstants>$(DefineConstants);MONO;MONOMELON</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'Il2cpp'">
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>ExpandedProducts_Il2cpp</AssemblyName>
+    <DefineConstants>$(DefineConstants);IL2CPP;IL2CPPMELON</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(Configuration)' == 'Mono'">
+    <Reference Include="MelonLoader" HintPath="$(MelonLoaderPath)" Private="false" />
+    <Reference Include="Assembly-CSharp" HintPath="$(GameAssembliesPath)/Assembly-CSharp.dll" Private="false" />
+    <Reference Include="S1API" HintPath="$(S1ApiPath)" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(GameAssembliesPath)/UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="UnityEngine.IMGUIModule" HintPath="$(GameAssembliesPath)/UnityEngine.IMGUIModule.dll" Private="false" />
+    <Reference Include="UnityEngine.TextRenderingModule" HintPath="$(GameAssembliesPath)/UnityEngine.TextRenderingModule.dll" Private="false" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(Configuration)' == 'Il2cpp'">
+    <Reference Include="0Harmony" HintPath="$(MelonLoaderDir)/0Harmony.dll" Private="false" />
+    <Reference Include="MelonLoader" HintPath="$(MelonLoaderPath)" Private="false" />
+    <Reference Include="Il2CppInterop.Runtime" HintPath="$(MelonLoaderDir)/Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="Il2Cppmscorlib" HintPath="$(GameAssembliesPath)/Il2Cppmscorlib.dll" Private="false" />
+    <Reference Include="Assembly-CSharp" HintPath="$(GameAssembliesPath)/Assembly-CSharp.dll" Private="false" />
+    <Reference Include="Il2CppFishNet.Runtime" HintPath="$(GameAssembliesPath)/Il2CppFishNet.Runtime.dll" Private="false" />
+    <Reference Include="Il2CppScheduleOne.Core" HintPath="$(GameAssembliesPath)/Il2CppScheduleOne.Core.dll" Private="false" />
+    <Reference Include="S1API" HintPath="$(S1ApiPath)" Private="false" />
+    <Reference Include="UnityEngine" HintPath="$(GameAssembliesPath)/UnityEngine.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(GameAssembliesPath)/UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="UnityEngine.IMGUIModule" HintPath="$(GameAssembliesPath)/UnityEngine.IMGUIModule.dll" Private="false" />
+    <Reference Include="UnityEngine.TextRenderingModule" HintPath="$(GameAssembliesPath)/UnityEngine.TextRenderingModule.dll" Private="false" />
+    <Reference Include="UnityEngine.ParticleSystemModule" HintPath="$(GameAssembliesPath)/UnityEngine.ParticleSystemModule.dll" Private="false" />
+    <Reference Include="UnityEngine.PhysicsModule" HintPath="$(GameAssembliesPath)/UnityEngine.PhysicsModule.dll" Private="false" />
+    <Reference Include="UnityEngine.UI" HintPath="$(GameAssembliesPath)/UnityEngine.UI.dll" Private="false" />
+    <Reference Include="Unity.TextMeshPro" HintPath="$(GameAssembliesPath)/Unity.TextMeshPro.dll" Private="false" />
+  </ItemGroup>
+
+  <Target Name="ValidateBuildPaths" BeforeTargets="ResolveReferences">
+    <Error Condition="'$(Configuration)' != 'Mono' and '$(Configuration)' != 'Il2cpp'" Text="Build with Configuration=Mono or Configuration=Il2cpp." />
+    <Error Condition="!Exists('$(MelonLoaderPath)')" Text="MelonLoaderPath does not point to MelonLoader.dll." />
+    <Error Condition="!Exists('$(GameAssembliesPath)/Assembly-CSharp.dll')" Text="GameAssembliesPath does not contain generated Assembly-CSharp.dll files." />
+    <Error Condition="!Exists('$(S1ApiPath)')" Text="S1ApiPath does not point to the runtime-matching S1API.dll." />
+    <Error Condition="'$(Configuration)' == 'Il2cpp' and !Exists('$(MelonLoaderDir)/Il2CppInterop.Runtime.dll')" Text="The IL2CPP MelonLoader runtime is incomplete: Il2CppInterop.Runtime.dll is missing." />
+  </Target>
+</Project>

@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <MelonLoaderPath>C:\Path\To\Schedule I\MelonLoader\net6\MelonLoader.dll</MelonLoaderPath>
+    <GameManagedPath>C:\Path\To\Schedule I\Schedule I_Data\Managed</GameManagedPath>
+    <S1ApiPath>C:\Path\To\Schedule I\Mods\S1API.dll</S1ApiPath>
+  </PropertyGroup>
+</Project>

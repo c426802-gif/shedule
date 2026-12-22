@@ -1,0 +1,12 @@
+C:\Users\Corey\Downloads\ScheduleI_ExpandedProducts_v0.2.11.30_DaveLaundromatStashConfirmed\ScheduleI_ExpandedProducts\src\bin\Il2cpp\net6.0\ExpandedProducts_Il2cpp.deps.json
+C:\Users\Corey\Downloads\ScheduleI_ExpandedProducts_v0.2.11.30_DaveLaundromatStashConfirmed\ScheduleI_ExpandedProducts\src\bin\Il2cpp\net6.0\ExpandedProducts_Il2cpp.dll
+C:\Users\Corey\Downloads\ScheduleI_ExpandedProducts_v0.2.11.30_DaveLaundromatStashConfirmed\ScheduleI_ExpandedProducts\src\bin\Il2cpp\net6.0\ExpandedProducts_Il2cpp.pdb
+C:\Users\Corey\Downloads\ScheduleI_ExpandedProducts_v0.2.11.30_DaveLaundromatStashConfirmed\ScheduleI_ExpandedProducts\src\obj\Il2cpp\net6.0\ExpandedProducts.csproj.AssemblyReference.cache
+C:\Users\Corey\Downloads\ScheduleI_ExpandedProducts_v0.2.11.30_DaveLaundromatStashConfirmed\ScheduleI_ExpandedProducts\src\obj\Il2cpp\net6.0\ExpandedProducts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Corey\Downloads\ScheduleI_ExpandedProducts_v0.2.11.30_DaveLaundromatStashConfirmed\ScheduleI_ExpandedProducts\src\obj\Il2cpp\net6.0\ExpandedProducts.AssemblyInfoInputs.cache
+C:\Users\Corey\Downloads\ScheduleI_ExpandedProducts_v0.2.11.30_DaveLaundromatStashConfirmed\ScheduleI_ExpandedProducts\src\obj\Il2cpp\net6.0\ExpandedProducts.AssemblyInfo.cs
+C:\Users\Corey\Downloads\ScheduleI_ExpandedProducts_v0.2.11.30_DaveLaundromatStashConfirmed\ScheduleI_ExpandedProducts\src\obj\Il2cpp\net6.0\ExpandedProducts.csproj.CoreCompileInputs.cache
+C:\Users\Corey\Downloads\ScheduleI_ExpandedProducts_v0.2.11.30_DaveLaundromatStashConfirmed\ScheduleI_ExpandedProducts\src\obj\Il2cpp\net6.0\ExpandedProducts_Il2cpp.dll
+C:\Users\Corey\Downloads\ScheduleI_ExpandedProducts_v0.2.11.30_DaveLaundromatStashConfirmed\ScheduleI_ExpandedProducts\src\obj\Il2cpp\net6.0\refint\ExpandedProducts_Il2cpp.dll
+C:\Users\Corey\Downloads\ScheduleI_ExpandedProducts_v0.2.11.30_DaveLaundromatStashConfirmed\ScheduleI_ExpandedProducts\src\obj\Il2cpp\net6.0\ExpandedProducts_Il2cpp.pdb
+C:\Users\Corey\Downloads\ScheduleI_ExpandedProducts_v0.2.11.30_DaveLaundromatStashConfirmed\ScheduleI_ExpandedProducts\src\obj\Il2cpp\net6.0\ref\ExpandedProducts_Il2cpp.dll

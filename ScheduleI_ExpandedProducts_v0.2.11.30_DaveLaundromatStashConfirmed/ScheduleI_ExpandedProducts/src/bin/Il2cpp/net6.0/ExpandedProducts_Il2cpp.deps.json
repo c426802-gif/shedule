@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "ExpandedProducts_Il2cpp/0.2.11.30": {
+        "runtime": {
+          "ExpandedProducts_Il2cpp.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ExpandedProducts_Il2cpp/0.2.11.30": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
